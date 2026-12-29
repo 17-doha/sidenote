@@ -23,7 +23,7 @@ It runs on a free Gemini API key.
 
 You need Chrome 116 or later. Sidenote isn't in the Chrome Web Store.
 
-1. Click **Code**, then **Download ZIP**, and unzip it. Or clone this repository.
+1. Click **Code**, then **Download ZIP**, and unzip it. Or run `git clone https://github.com/17-doha/sidenote.git`.
 2. Keep the folder somewhere permanent. If you move it later, Chrome treats it as a new extension and your saved notes won't appear.
 3. Open `chrome://extensions` and turn on **Developer mode**.
 4. Click **Load unpacked** and choose the folder that contains `manifest.json`.
