@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Sidenote",
+  "version": "1.0.0",
+  "description": "Follows one lesson tab. Turns what you highlight and say about it into study notes.",
+  "minimum_chrome_version": "116",
+  "permissions": ["sidePanel", "storage", "scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "panel.html" },
+  "action": { "default_title": "Open Sidenote" },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "commands": {
+    "talk-over": {
+      "suggested_key": { "default": "Alt+Shift+N" },
+      "description": "Say one note while the video keeps playing"
+    }
+  }
+}
