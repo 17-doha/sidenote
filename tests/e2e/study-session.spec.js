@@ -31,6 +31,7 @@ test.beforeEach(async () => {
       '--use-fake-ui-for-media-stream',
       `--use-file-for-fake-audio-capture=${mic}`,
       '--autoplay-policy=no-user-gesture-required',
+      '--disable-audio-output', // CI machines have no sound card
     ],
   });
   gemini = new FakeGemini();
@@ -67,7 +68,9 @@ test('keeps remarks about the lesson and leaves out the rest', async () => {
 
 test('closes the mic while the lesson plays, except to talk over it once', async () => {
   const player = lesson.frameLocator('iframe').locator('#player');
-  await player.evaluate((media) => media.play());
+  await player.evaluate((media) => {
+    media.play(); // not awaited, so a stuck player fails the next check instead of hanging
+  });
   await expect(panel.locator('#statusText')).toHaveText(/^Video playing, mic off/);
   await expect(panel.locator('#status')).not.toHaveClass(/on/);
   await panel.locator('#over').evaluate((button) => button.click());
