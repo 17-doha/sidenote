@@ -88,6 +88,10 @@ npm run test:e2e
 
 See [the architecture notes](docs/architecture.md) for how it fits together, and [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
+## Author
+
+Created by [Doha](https://github.com/17-doha), a machine learning engineer, for her own studying.
+
 ## Licence
 
 [MIT](LICENSE)

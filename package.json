@@ -4,6 +4,7 @@
   "private": true,
   "description": "Chrome side panel that turns what you highlight and say about an online lesson into study notes",
   "license": "MIT",
+  "author": "Doha (https://github.com/17-doha)",
   "repository": "github:17-doha/sidenote",
   "type": "module",
   "engines": {
