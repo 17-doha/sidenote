@@ -90,7 +90,7 @@ See [the architecture notes](docs/architecture.md) for how it fits together, and
 
 ## Author
 
-Created by [Doha](https://github.com/17-doha), a machine learning engineer, for her own studying.
+Created by [Doha](https://github.com/17-doha).
 
 ## Licence
 
