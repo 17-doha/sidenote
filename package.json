@@ -1,0 +1,27 @@
+{
+  "name": "sidenote",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Chrome side panel that turns what you highlight and say about an online lesson into study notes",
+  "license": "MIT",
+  "repository": "github:17-doha/sidenote",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test 'tests/unit/*.test.js'",
+    "test:e2e": "playwright test",
+    "check": "npm run lint && npm run format:check && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.63.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3"
+  }
+}

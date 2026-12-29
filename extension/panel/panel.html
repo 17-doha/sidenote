@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Sidenote</title>
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="panel.css" />
+  </head>
+  <body>
+    <div id="blocked" class="pad" hidden>
+      Sidenote is already open in another Chrome window. Close it there first.
+    </div>
+    <main id="home" class="pad stack" hidden>
+      <h1>Which lesson are you studying?</h1>
+      <div id="needKey" class="card" hidden>
+        <h2>First, add your free Gemini key</h2>
+        <p>
+          Create one in
+          <a href="https://aistudio.google.com/apikey" target="_blank">Google AI Studio</a>. It asks
+          for a Google account, not a card. Leave billing off and Google can't charge you.
+        </p>
+        <div class="row">
+          <input
+            id="firstKey"
+            type="password"
+            autocomplete="off"
+            aria-label="Gemini API key"
+            placeholder="Paste the key"
+          /><button id="saveKey" class="main">Save</button>
+        </div>
+        <p id="keyResult" class="soft" role="status"></p>
+      </div>
+      <button id="useTab" class="main">Follow the tab I'm on</button>
+      <form id="linkForm" class="row">
+        <input
+          id="link"
+          type="url"
+          aria-label="Lesson link"
+          placeholder="Or paste a lesson link"
+        /><button>Open</button>
+      </form>
+      <p id="homeError" class="notice" role="alert" hidden></p>
+      <section id="past" class="stack" hidden>
+        <h2>Earlier lessons</h2>
+        <div id="pastList" class="stack"></div>
+      </section>
+      <details>
+        <summary>Settings</summary>
+        <div class="stack inset">
+          <label>Gemini API key<input id="key" type="password" autocomplete="off" /></label>
+          <label
+            >Write my notes in<select id="lang">
+              <option value="en">English</option>
+              <option value="both">English, with Arabic meanings</option>
+              <option value="ar">Arabic, with English terms</option>
+            </select></label
+          >
+          <p class="soft">
+            While it listens, your voice, your highlights and the lesson text go to Google's Gemini.
+            On the free plan Google may use them to improve its products, and people may review
+            them. Turn the mic off for private conversations.
+          </p>
+        </div>
+      </details>
+    </main>
+    <main id="live" hidden>
+      <header>
+        <h1 id="title"></h1>
+        <div id="status" role="status">
+          <span id="dot"></span><span id="statusText"></span
+          ><span id="level" aria-hidden="true"><i></i></span>
+        </div>
+        <div class="row">
+          <button id="mic" aria-pressed="true">Mic on</button
+          ><button id="over" aria-pressed="false" title="Alt+Shift+N (Option+Shift+N on a Mac)">
+            Talk over video</button
+          ><button id="finish" class="main">Finish</button>
+        </div>
+        <p id="notice" class="notice" role="alert" hidden></p>
+        <button id="grant" hidden>Allow the microphone</button
+        ><button id="refollow" hidden>Follow this page instead</button>
+      </header>
+      <section id="cards" class="stack pad"></section>
+      <p id="empty" class="pad soft">
+        Highlight something in the lesson, or pause the video and say what you noticed. Your notes
+        appear here.
+      </p>
+      <details id="ignored" class="pad" hidden>
+        <summary></summary>
+        <p class="soft">Heard, but not about the lesson. This list isn't saved.</p>
+        <div></div>
+      </details>
+      <form id="typeForm" class="row">
+        <input id="typed" dir="auto" aria-label="Type a note" placeholder="Type a note" /><button>
+          Add
+        </button>
+      </form>
+    </main>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

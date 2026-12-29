@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Lesson review</title>
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="review.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1 id="title"></h1>
+        <p class="soft"><a id="url" target="_blank"></a></p>
+        <div class="row tools">
+          <button id="copy" class="main">Copy for Claude</button
+          ><button id="save">Download notes</button><button id="print">Print or save as PDF</button
+          ><button id="redo">Rebuild summary</button>
+        </div>
+        <p id="msg" class="soft" role="status"></p>
+      </header>
+      <section id="sum" hidden>
+        <h2>What you learned</h2>
+        <ul></ul>
+      </section>
+      <section id="map" hidden>
+        <h2>How it connects</h2>
+        <div></div>
+      </section>
+      <section id="quiz" hidden>
+        <h2>Test yourself</h2>
+        <div class="stack"></div>
+      </section>
+      <section id="notes"><h2>Your notes</h2></section>
+    </main>
+    <script type="module" src="review.js"></script>
+  </body>
+</html>

@@ -1,0 +1,112 @@
+main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+  display: grid;
+  gap: 40px;
+}
+header {
+  display: grid;
+  gap: 10px;
+}
+h1 {
+  font-size: 28px;
+  text-wrap: balance;
+}
+h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+ul {
+  margin: 0;
+  padding-inline-start: 20px;
+  display: grid;
+  gap: 6px;
+  max-width: 68ch;
+}
+.group {
+  margin-top: 20px;
+}
+.group h3 {
+  margin-bottom: 10px;
+  color: var(--soft);
+}
+.grid {
+  columns: 2 340px;
+  column-gap: 14px;
+}
+.grid .card {
+  break-inside: avoid;
+  margin-bottom: 14px;
+}
+#map > div {
+  overflow-x: auto;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px;
+}
+.diagram {
+  display: block;
+  margin: auto;
+  width: 100%;
+  min-width: 560px;
+  font-size: 14px;
+}
+.node {
+  fill: var(--c);
+  stroke: none;
+}
+.node-label {
+  fill: #1d1b16;
+  text-anchor: middle;
+  font-weight: 600;
+}
+.edge {
+  fill: none;
+  stroke: var(--soft);
+  stroke-width: 1.5;
+}
+.tip {
+  fill: var(--soft);
+}
+.edge-label {
+  fill: var(--ink);
+  text-anchor: middle;
+  font-size: 13px;
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 6px;
+  stroke-linejoin: round;
+}
+#quiz details {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+#quiz summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+#quiz p {
+  margin-top: 8px;
+  white-space: pre-line;
+}
+@media print {
+  :root {
+    color-scheme: light;
+  }
+  .tools,
+  #msg,
+  .card footer {
+    display: none;
+  }
+  main {
+    padding: 0;
+  }
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
